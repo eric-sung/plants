@@ -246,7 +246,7 @@ export default function Home() {
             <div className="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
               <div className="relative h-64">
                 <Image 
-                  src="/images/zz-plants.jpeg"
+                  src="/images/zz-plant.jpeg"
                   alt="ZZ Plant green plant" 
                   fill
                   style={{ objectFit: "cover" }}
