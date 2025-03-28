@@ -4,7 +4,6 @@ import Link from "next/link";
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
-      <!-- Google tag (gtag.js) -->
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z3CCKS2873"></script>
       <script>
         window.dataLayer = window.dataLayer || [];
