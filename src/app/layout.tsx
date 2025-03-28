@@ -35,7 +35,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>{children}</body>
-      <GoogleAnalytics gaId="G-J3GWP8FJH4" />
+      <GoogleAnalytics gaId="G-Z3CCKS2873" />
     </html>
   );
 }
